@@ -2,11 +2,11 @@
   "sumber": [
     "scripts/source/B/metrics_testing.csv",
     "scripts/source/B/metrics_validation.csv",
-    "scripts/source/C/metrics.json"
+    "scripts/source/C/metrics.json",
+    "scripts/source/C/metrics_validation.csv"
   ],
   "catatan": [
-    "Validation B hanya memiliki metrik macro (tanpa per kelas dan ROC AUC) di berkas sumber.",
-    "Metrik Validation C belum tersedia di web_assets. Jalankan ulang Rapikan_Folder_DL.ipynb."
+    "Validation B hanya memiliki metrik macro (tanpa per kelas dan ROC AUC) di berkas sumber."
   ],
   "Testing": {
     "B": {
@@ -62,6 +62,22 @@
       "f1_kotor": null,
       "roc_auc": null
     },
-    "C": null
+    "C": {
+      "model": "C",
+      "variant": "P1",
+      "split": "Validation",
+      "n_samples": 52,
+      "accuracy": 0.8076923076923077,
+      "precision_macro": 0.825,
+      "recall_macro": 0.8076923076923077,
+      "f1_macro": 0.8050974512743628,
+      "precision_bersih": 0.75,
+      "recall_bersih": 0.9230769230769231,
+      "f1_bersih": 0.8275862068965517,
+      "precision_kotor": 0.9,
+      "recall_kotor": 0.6923076923076923,
+      "f1_kotor": 0.782608695652174,
+      "roc_auc": 0.9230769230769231
+    }
   }
 }

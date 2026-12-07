@@ -43,8 +43,8 @@
         26,
         28
       ],
-      "turunan": true,
-      "sumber": "Diturunkan dari recall per kelas di scripts/source/C/metrics.json (Bersih benar = round(recall_bersih x 26) = 20, Kotor benar = round(recall_kotor x 28) = 27). Prediksi per citra C belum tersedia. Hasil dicek silang dengan akurasi dan presisi per kelas."
+      "turunan": false,
+      "sumber": "Dihitung dari scripts/source/C/predictions_testing.csv (satu baris per citra, ambang 0,5)."
     }
   },
   "Validation": {
@@ -69,6 +69,26 @@
       "turunan": false,
       "sumber": "Dihitung dari scripts/source/B/predictions_validation.csv (satu baris per citra, ambang 0,5)."
     },
-    "C": null
+    "C": {
+      "model": "C",
+      "split": "Validation",
+      "n": 52,
+      "matrix": [
+        [
+          24,
+          2
+        ],
+        [
+          8,
+          18
+        ]
+      ],
+      "total_per_kelas": [
+        26,
+        26
+      ],
+      "turunan": false,
+      "sumber": "Dihitung dari scripts/source/C/predictions_validation.csv (satu baris per citra, ambang 0,5)."
+    }
   }
 }

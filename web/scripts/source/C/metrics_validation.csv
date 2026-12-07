@@ -1,0 +1,2 @@
+eksperimen,model,variant,split,n_samples,accuracy,precision_macro,recall_macro,f1_macro,precision_bersih,recall_bersih,f1_bersih,precision_kotor,recall_kotor,f1_kotor,roc_auc
+C,MobileNetV2,P1,Validation,52,0.8076923076923077,0.825,0.8076923076923077,0.8050974512743628,0.75,0.9230769230769231,0.8275862068965517,0.9,0.6923076923076923,0.782608695652174,0.9230769230769231

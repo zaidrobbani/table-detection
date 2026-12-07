@@ -11,6 +11,7 @@
     "lint": "biome lint",
     "typecheck": "next typegen && tsc --noEmit",
     "build:data": "bun run scripts/build-eksperimen-data.ts",
+    "sync:drive": "bun run scripts/sync-drive.ts",
     "prepare": "lefthook install"
   },
   "dependencies": {

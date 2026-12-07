@@ -31,26 +31,79 @@
       "src": "/figures/B/training_curve_25epoch.png",
       "kelompok": "training",
       "model": "B"
-    }
-  ],
-  "belum_ada": [
+    },
+    {
+      "id": "kurva-c",
+      "judul": "Kurva training C",
+      "caption": "Loss dan akurasi model C (CLAHE, P1) selama training.",
+      "src": "/figures/C/training_curve.png",
+      "kelompok": "training",
+      "model": "C"
+    },
+    {
+      "id": "val-loss-b-vs-c",
+      "judul": "Validation loss B vs C",
+      "caption": "Validation loss model B (P0) dan C (P1) per epoch.",
+      "src": "/figures/C/val_loss_B_vs_C.png",
+      "kelompok": "training",
+      "model": "B_vs_C"
+    },
+    {
+      "id": "cm-c",
+      "judul": "Confusion matrix C",
+      "caption": "Confusion matrix model C (CLAHE, P1).",
+      "src": "/figures/C/confusion_matrix_c.png",
+      "kelompok": "confusion",
+      "model": "C"
+    },
+    {
+      "id": "cm-b-vs-c",
+      "judul": "Confusion matrix B vs C",
+      "caption": "Confusion matrix model B (P0) dan C (P1) berdampingan.",
+      "src": "/figures/C/confusion_matrix_B_vs_C.png",
+      "kelompok": "confusion",
+      "model": "B_vs_C"
+    },
+    {
+      "id": "citra-beda-b-c",
+      "judul": "Citra dengan prediksi B dan C berbeda",
+      "caption": "Citra Testing yang diklasifikasi berbeda oleh model B dan C.",
+      "src": "/figures/C/citra_beda_hasil_B_C.png",
+      "kelompok": "confusion",
+      "model": "B_vs_C"
+    },
+    {
+      "id": "statistik-p0-p1",
+      "judul": "Statistik citra P0 vs P1",
+      "caption": "Statistik kanal L dan kontras citra tanpa PCD (P0) dan dengan CLAHE (P1).",
+      "src": "/figures/C/statistik_p0_vs_p1.png",
+      "kelompok": "clahe",
+      "model": "B_vs_C"
+    },
     {
       "id": "gradcam-b-vs-c",
       "judul": "Grad-CAM B vs C",
+      "caption": "Perbandingan Grad-CAM model B (P0) dan C (P1) pada citra yang sama.",
+      "src": "/figures/C/gradcam_B_vs_C.png",
       "kelompok": "gradcam",
-      "nama_file": "gradcam_B_vs_C.png"
+      "model": "B_vs_C"
     },
     {
       "id": "gradcam-kesalahan-c",
       "judul": "Grad-CAM kesalahan model C",
+      "caption": "Grad-CAM pada citra yang salah diklasifikasi model C.",
+      "src": "/figures/C/gradcam_kesalahan_C.png",
       "kelompok": "gradcam",
-      "nama_file": "gradcam_kesalahan_C.png"
+      "model": "C"
     },
     {
       "id": "visual-p0-p1",
       "judul": "Visual P0 vs P1",
+      "caption": "Perbandingan visual citra tanpa PCD (P0) dan dengan CLAHE (P1).",
+      "src": "/figures/C/visual_p0_vs_p1.png",
       "kelompok": "clahe",
-      "nama_file": "visual_p0_vs_p1.png"
+      "model": "B_vs_C"
     }
-  ]
+  ],
+  "belum_ada": []
 }

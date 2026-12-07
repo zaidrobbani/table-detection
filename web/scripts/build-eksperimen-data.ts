@@ -4,7 +4,8 @@
  * Jalankan: bun run build:data
  *
  * Aturan: angka HANYA dari berkas sumber. Data yang belum ada menjadi null.
- * Berkas opsional dipakai otomatis bila nanti ditambahkan:
+ * Berkas sumber disinkronkan dari Google Drive oleh scripts/sync-drive.ts
+ * (lihat .github/workflows/sync-drive.yml). Berkas opsional dipakai otomatis:
  *   C/metrics_validation.csv          -> metrik Validation C
  *   C/training_history_25epoch.csv    -> riwayat training C (atau C/training_history.csv)
  *   C/predictions_testing.csv         -> confusion Testing C eksak + prob_kotor_C
@@ -167,6 +168,12 @@ interface MetricsJson {
   };
 }
 
+/** Kolom angka opsional di CSV metrik; null bila tidak ada. */
+const angkaOpsional = (r: Baris, kolom: keyof MetrikJson): number | null => {
+  const v = r[kolom];
+  return v === undefined || v === "" ? null : angka(v, kolom);
+};
+
 const dariCsvMacro = (
   r: Baris,
   model: ModelKey,
@@ -181,13 +188,15 @@ const dariCsvMacro = (
   precision_macro: angka(r.precision_macro, "precision_macro"),
   recall_macro: angka(r.recall_macro, "recall_macro"),
   f1_macro: angka(r.f1_macro, "f1_macro"),
-  precision_bersih: extra?.precision_bersih ?? null,
-  recall_bersih: extra?.recall_bersih ?? null,
-  f1_bersih: extra?.f1_bersih ?? null,
-  precision_kotor: extra?.precision_kotor ?? null,
-  recall_kotor: extra?.recall_kotor ?? null,
-  f1_kotor: extra?.f1_kotor ?? null,
-  roc_auc: extra?.roc_auc ?? null,
+  precision_bersih:
+    extra?.precision_bersih ?? angkaOpsional(r, "precision_bersih"),
+  recall_bersih: extra?.recall_bersih ?? angkaOpsional(r, "recall_bersih"),
+  f1_bersih: extra?.f1_bersih ?? angkaOpsional(r, "f1_bersih"),
+  precision_kotor:
+    extra?.precision_kotor ?? angkaOpsional(r, "precision_kotor"),
+  recall_kotor: extra?.recall_kotor ?? angkaOpsional(r, "recall_kotor"),
+  f1_kotor: extra?.f1_kotor ?? angkaOpsional(r, "f1_kotor"),
+  roc_auc: extra?.roc_auc ?? angkaOpsional(r, "roc_auc"),
 });
 
 const dariJson = (
@@ -284,12 +293,16 @@ interface Pred {
   prob_kotor: number;
 }
 
+/**
+ * Dua format prediksi didukung: notebook B (y_true, y_pred) dan
+ * notebook C (label, pred). Kolom lain diabaikan.
+ */
 const bacaPrediksi = (rel: string): Pred[] =>
   bacaCsv(rel).map((r) => ({
     key: r.key ?? "",
     kelas: (r.kelas === "Kotor" ? "Kotor" : "Bersih") as KelasKey,
-    y_true: angka(r.y_true, `${rel} y_true`),
-    y_pred: angka(r.y_pred, `${rel} y_pred`),
+    y_true: angka(r.y_true ?? r.label, `${rel} y_true/label`),
+    y_pred: angka(r.y_pred ?? r.pred, `${rel} y_pred/pred`),
     prob_kotor: angka(r.prob_kotor, `${rel} prob_kotor`),
   }));
 
@@ -392,6 +405,25 @@ const buatConfusion = (metrics: MetricsData): ConfusionData => {
   const C_val = adaFile("C/predictions_validation.csv")
     ? confusionDariPrediksi("C/predictions_validation.csv", "C", "Validation")
     : null;
+
+  // Cek silang C: prediksi per citra harus cocok dengan berkas metrik C.
+  const akurasi = (c: Confusion) => (c.matrix[0][0] + c.matrix[1][1]) / c.n;
+  if (!C_test.turunan) {
+    dekat(
+      akurasi(C_test),
+      metrics.Testing.C.accuracy,
+      1e-9,
+      "accuracy C Testing dari confusion vs metrics",
+    );
+  }
+  if (C_val && metrics.Validation.C) {
+    dekat(
+      akurasi(C_val),
+      metrics.Validation.C.accuracy,
+      1e-9,
+      "accuracy C Validation dari confusion vs metrics",
+    );
+  }
 
   return {
     labels: ["Bersih", "Kotor"],
@@ -576,7 +608,7 @@ interface KatalogFigur {
 
 const KATALOG_FIGUR: KatalogFigur[] = [
   {
-    nama: "confusion_matrix_testing.png",
+    nama: "B/confusion_matrix_testing.png",
     id: "cm-b-testing",
     judul: "Confusion matrix B, Testing",
     caption: "Confusion matrix model B (tanpa PCD, P0) pada 54 citra Testing.",
@@ -584,7 +616,7 @@ const KATALOG_FIGUR: KatalogFigur[] = [
     model: "B",
   },
   {
-    nama: "confusion_matrix_validation.png",
+    nama: "B/confusion_matrix_validation.png",
     id: "cm-b-validation",
     judul: "Confusion matrix B, Validation",
     caption:
@@ -593,7 +625,7 @@ const KATALOG_FIGUR: KatalogFigur[] = [
     model: "B",
   },
   {
-    nama: "training_curve.png",
+    nama: "B/training_curve.png",
     id: "kurva-b-15",
     judul: "Kurva training B, tahap 1",
     caption:
@@ -602,13 +634,62 @@ const KATALOG_FIGUR: KatalogFigur[] = [
     model: "B",
   },
   {
-    nama: "training_curve_25epoch.png",
+    nama: "B/training_curve_25epoch.png",
     id: "kurva-b-25",
     judul: "Kurva training B, 25 epoch",
     caption:
       "Loss dan akurasi model B selama 25 epoch; tahap 2 dimulai pada epoch 16.",
     kelompok: "training",
     model: "B",
+  },
+  {
+    nama: "C/training_curve.png",
+    id: "kurva-c",
+    judul: "Kurva training C",
+    caption: "Loss dan akurasi model C (CLAHE, P1) selama training.",
+    kelompok: "training",
+    model: "C",
+  },
+  {
+    nama: "val_loss_B_vs_C.png",
+    id: "val-loss-b-vs-c",
+    judul: "Validation loss B vs C",
+    caption: "Validation loss model B (P0) dan C (P1) per epoch.",
+    kelompok: "training",
+    model: "B_vs_C",
+  },
+  {
+    nama: "confusion_matrix_c.png",
+    id: "cm-c",
+    judul: "Confusion matrix C",
+    caption: "Confusion matrix model C (CLAHE, P1).",
+    kelompok: "confusion",
+    model: "C",
+  },
+  {
+    nama: "confusion_matrix_B_vs_C.png",
+    id: "cm-b-vs-c",
+    judul: "Confusion matrix B vs C",
+    caption: "Confusion matrix model B (P0) dan C (P1) berdampingan.",
+    kelompok: "confusion",
+    model: "B_vs_C",
+  },
+  {
+    nama: "citra_beda_hasil_B_C.png",
+    id: "citra-beda-b-c",
+    judul: "Citra dengan prediksi B dan C berbeda",
+    caption: "Citra Testing yang diklasifikasi berbeda oleh model B dan C.",
+    kelompok: "confusion",
+    model: "B_vs_C",
+  },
+  {
+    nama: "statistik_p0_vs_p1.png",
+    id: "statistik-p0-p1",
+    judul: "Statistik citra P0 vs P1",
+    caption:
+      "Statistik kanal L dan kontras citra tanpa PCD (P0) dan dengan CLAHE (P1).",
+    kelompok: "clahe",
+    model: "B_vs_C",
   },
   {
     nama: "gradcam_B_vs_C.png",

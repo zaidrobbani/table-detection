@@ -1,0 +1,5 @@
+pipeline,kelas,mean_L,std_L,kontras_lokal,laplacian_var,geser_warna_ab
+P0,Bersih,148.47,56.14,23.79,1210.47,0.0
+P0,Kotor,144.19,58.54,26.2,1726.13,0.0
+P1,Bersih,157.28,58.85,29.94,2051.56,0.14
+P1,Kotor,152.94,61.29,33.15,2742.56,0.13

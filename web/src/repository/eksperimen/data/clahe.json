@@ -13,9 +13,137 @@
     ],
     "ruang_warna": "LAB (CLAHE hanya pada kanal L)"
   },
-  "tabel": null,
-  "figur": null,
+  "tabel": [
+    {
+      "split": "Validation",
+      "metrik": "accuracy",
+      "B_P0": 0.7884615384615384,
+      "C_P1": 0.8076923076923077,
+      "delta_C_min_B": 0.019230769230769273
+    },
+    {
+      "split": "Validation",
+      "metrik": "precision_macro",
+      "B_P0": 0.8110047846889952,
+      "C_P1": 0.825,
+      "delta_C_min_B": 0.013995215311004783
+    },
+    {
+      "split": "Validation",
+      "metrik": "recall_macro",
+      "B_P0": 0.7884615384615385,
+      "C_P1": 0.8076923076923077,
+      "delta_C_min_B": 0.019230769230769162
+    },
+    {
+      "split": "Validation",
+      "metrik": "f1_macro",
+      "B_P0": 0.784557438794727,
+      "C_P1": 0.8050974512743628,
+      "delta_C_min_B": 0.020540012479635883
+    },
+    {
+      "split": "Validation",
+      "metrik": "recall_bersih",
+      "B_P0": 0.9230769230769231,
+      "C_P1": 0.9230769230769231,
+      "delta_C_min_B": 0
+    },
+    {
+      "split": "Validation",
+      "metrik": "recall_kotor",
+      "B_P0": 0.6538461538461539,
+      "C_P1": 0.6923076923076923,
+      "delta_C_min_B": 0.038461538461538436
+    },
+    {
+      "split": "Validation",
+      "metrik": "f1_bersih",
+      "B_P0": 0.8135593220338984,
+      "C_P1": 0.8275862068965517,
+      "delta_C_min_B": 0.014026884862653355
+    },
+    {
+      "split": "Validation",
+      "metrik": "f1_kotor",
+      "B_P0": 0.7555555555555555,
+      "C_P1": 0.782608695652174,
+      "delta_C_min_B": 0.02705314009661841
+    },
+    {
+      "split": "Validation",
+      "metrik": "roc_auc",
+      "B_P0": 0.9171597633136095,
+      "C_P1": 0.9230769230769231,
+      "delta_C_min_B": 0.00591715976331364
+    },
+    {
+      "split": "Testing",
+      "metrik": "accuracy",
+      "B_P0": 0.8148148148148148,
+      "C_P1": 0.8703703703703703,
+      "delta_C_min_B": 0.05555555555555558
+    },
+    {
+      "split": "Testing",
+      "metrik": "precision_macro",
+      "B_P0": 0.8323529411764705,
+      "C_P1": 0.8852813852813852,
+      "delta_C_min_B": 0.05292844410491471
+    },
+    {
+      "split": "Testing",
+      "metrik": "recall_macro",
+      "B_P0": 0.8104395604395604,
+      "C_P1": 0.8667582417582418,
+      "delta_C_min_B": 0.05631868131868134
+    },
+    {
+      "split": "Testing",
+      "metrik": "f1_macro",
+      "B_P0": 0.8106591865357644,
+      "C_P1": 0.8681548657132891,
+      "delta_C_min_B": 0.05749567917752474
+    },
+    {
+      "split": "Testing",
+      "metrik": "recall_bersih",
+      "B_P0": 0.6923076923076923,
+      "C_P1": 0.7692307692307693,
+      "delta_C_min_B": 0.07692307692307698
+    },
+    {
+      "split": "Testing",
+      "metrik": "recall_kotor",
+      "B_P0": 0.9285714285714286,
+      "C_P1": 0.9642857142857143,
+      "delta_C_min_B": 0.0357142857142857
+    },
+    {
+      "split": "Testing",
+      "metrik": "f1_bersih",
+      "B_P0": 0.782608695652174,
+      "C_P1": 0.851063829787234,
+      "delta_C_min_B": 0.0684551341350601
+    },
+    {
+      "split": "Testing",
+      "metrik": "f1_kotor",
+      "B_P0": 0.8387096774193549,
+      "C_P1": 0.8852459016393442,
+      "delta_C_min_B": 0.046536224219989375
+    },
+    {
+      "split": "Testing",
+      "metrik": "roc_auc",
+      "B_P0": 0.9052197802197802,
+      "C_P1": 0.923076923076923,
+      "delta_C_min_B": 0.017857142857142794
+    }
+  ],
+  "figur": "/figures/C/visual_p0_vs_p1.png",
   "sumber": [
-    "scripts/source/C/config_eksperimen_C.json"
+    "scripts/source/C/config_eksperimen_C.json",
+    "scripts/source/C/perbandingan_B_vs_C.csv"
   ]
 }

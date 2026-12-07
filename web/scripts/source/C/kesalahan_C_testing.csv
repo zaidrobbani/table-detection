@@ -1,0 +1,8 @@
+key,split,kelas,sumber,label,path_p1,prob_kotor,pred,pred_kelas,benar,keyakinan
+Testing/Bersih/Z_070_B_A_Crop.jpg,Testing,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P1_CLAHE/Testing/Bersih/Z_070_B_A_Crop.png,0.9246066,1,Kotor,False,0.9246066
+Testing/Bersih/F_033_B_A_Crop.jpg,Testing,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P1_CLAHE/Testing/Bersih/F_033_B_A_Crop.png,0.87849665,1,Kotor,False,0.87849665
+Testing/Bersih/F_033_B_D_Crop.jpg,Testing,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P1_CLAHE/Testing/Bersih/F_033_B_D_Crop.png,0.85745764,1,Kotor,False,0.85745764
+Testing/Bersih/Z_065_B_A_Crop.jpg,Testing,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P1_CLAHE/Testing/Bersih/Z_065_B_A_Crop.png,0.7120532,1,Kotor,False,0.7120532
+Testing/Bersih/Z_066_B_A_Crop.jpg,Testing,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P1_CLAHE/Testing/Bersih/Z_066_B_A_Crop.png,0.6426668,1,Kotor,False,0.6426668
+Testing/Kotor/F_047_K_A_Crop.jpg,Testing,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P1_CLAHE/Testing/Kotor/F_047_K_A_Crop.png,0.41729927,0,Bersih,False,0.5827007
+Testing/Bersih/F_029_B_D_Crop.jpg,Testing,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P1_CLAHE/Testing/Bersih/F_029_B_D_Crop.png,0.51629245,1,Kotor,False,0.51629245

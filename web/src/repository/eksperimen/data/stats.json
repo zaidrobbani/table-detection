@@ -9,6 +9,43 @@
   "delta_f1_macro": 0.05749567917752474,
   "ci95_low": -0.019969040247677983,
   "ci95_high": 0.14819370500189463,
-  "sumber": "scripts/source/C/metrics.json (uji_statistik)",
-  "tambahan": null
+  "sumber": "scripts/source/C/metrics.json (uji_statistik), scripts/source/C/statistik_p0_vs_p1.csv",
+  "tambahan": [
+    {
+      "pipeline": "P0",
+      "kelas": "Bersih",
+      "mean_L": 148.47,
+      "std_L": 56.14,
+      "kontras_lokal": 23.79,
+      "laplacian_var": 1210.47,
+      "geser_warna_ab": 0
+    },
+    {
+      "pipeline": "P0",
+      "kelas": "Kotor",
+      "mean_L": 144.19,
+      "std_L": 58.54,
+      "kontras_lokal": 26.2,
+      "laplacian_var": 1726.13,
+      "geser_warna_ab": 0
+    },
+    {
+      "pipeline": "P1",
+      "kelas": "Bersih",
+      "mean_L": 157.28,
+      "std_L": 58.85,
+      "kontras_lokal": 29.94,
+      "laplacian_var": 2051.56,
+      "geser_warna_ab": 0.14
+    },
+    {
+      "pipeline": "P1",
+      "kelas": "Kotor",
+      "mean_L": 152.94,
+      "std_L": 61.29,
+      "kontras_lokal": 33.15,
+      "laplacian_var": 2742.56,
+      "geser_warna_ab": 0.13
+    }
+  ]
 }

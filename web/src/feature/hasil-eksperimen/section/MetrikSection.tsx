@@ -98,7 +98,9 @@ const MetrikSection = ({ metrics }: MetrikSectionProps) => {
         </p>
         <Table>
           <caption className="sr-only">
-            Metrik macro Validation model B; model C belum tersedia.
+            {valC
+              ? "Metrik macro Validation model B dan C beserta selisih."
+              : "Metrik macro Validation model B; model C belum tersedia."}
           </caption>
           <TableHeader>
             <TableRow>

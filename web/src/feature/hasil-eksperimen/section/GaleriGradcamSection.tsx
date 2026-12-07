@@ -59,7 +59,7 @@ const GaleriGradcamSection = ({ figures }: GaleriGradcamSectionProps) => {
 
       <div>
         <h3 className="mb-3 font-heading font-semibold text-lg">
-          Figur notebook (model B)
+          Figur notebook
         </h3>
         {notebook.length > 0 ? (
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

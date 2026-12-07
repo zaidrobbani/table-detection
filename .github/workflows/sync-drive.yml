@@ -1,0 +1,57 @@
+# Sinkron data eksperimen dari Google Drive.
+#
+# Tidak ada jadwal: workflow ini hanya jalan saat Apps Script
+# (web/scripts/drive-watcher.gs) melihat berkas baru/berubah di folder Drive
+# dan mengirim repository_dispatch "drive-data-updated" beserta daftar berkas.
+# Bila ada perubahan, hasilnya di-commit ke main lalu Vercel deploy ulang.
+name: Sinkron data Drive
+
+on:
+  repository_dispatch:
+    types: [drive-data-updated]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-drive
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      LEFTHOOK: "0"
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version-file: web/package.json
+
+      - name: Simpan manifest dari Apps Script
+        env:
+          PAYLOAD: ${{ toJSON(github.event.client_payload) }}
+        run: printf '%s' "$PAYLOAD" > "$RUNNER_TEMP/manifest.json"
+
+      - name: Unduh berkas dari Drive
+        run: bun run sync:drive "$RUNNER_TEMP/manifest.json"
+
+      - name: Bangun ulang data eksperimen
+        run: bun run build:data
+
+      - name: Commit bila ada perubahan
+        run: |
+          git add scripts/source public/figures src/repository/eksperimen/data
+          if git diff --cached --quiet; then
+            echo "Data sama dengan yang sudah ada, tidak ada commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(data): sinkron data eksperimen dari drive"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
