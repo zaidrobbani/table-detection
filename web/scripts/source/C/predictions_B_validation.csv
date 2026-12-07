@@ -1,53 +1,53 @@
 key,split,kelas,sumber,label,path,prob_kotor,pred,pred_kelas,benar
-Validation/Bersih/F_012_B_A_Crop.jpg,Validation,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Bersih/F_012_B_A_Crop.png,0.19596212,0,Bersih,True
-Validation/Bersih/F_012_B_D_Crop.jpg,Validation,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Bersih/F_012_B_D_Crop.png,0.19931251,0,Bersih,True
-Validation/Bersih/F_013_B_A_Crop.jpg,Validation,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Bersih/F_013_B_A_Crop.png,0.12936985,0,Bersih,True
-Validation/Bersih/F_013_B_D_Crop.jpg,Validation,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Bersih/F_013_B_D_Crop.png,0.27538115,0,Bersih,True
-Validation/Bersih/Z_059_B_A_Crop.jpg,Validation,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Bersih/Z_059_B_A_Crop.png,0.016290493,0,Bersih,True
-Validation/Bersih/Z_059_B_D_Crop.jpg,Validation,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Bersih/Z_059_B_D_Crop.png,0.011228763,0,Bersih,True
-Validation/Bersih/Z_060_B_A_Crop.jpg,Validation,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Bersih/Z_060_B_A_Crop.png,0.012282481,0,Bersih,True
-Validation/Bersih/Z_060_B_D_Crop.jpg,Validation,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Bersih/Z_060_B_D_Crop.png,0.032107722,0,Bersih,True
-Validation/Bersih/Z_061_B_A_Crop.jpg,Validation,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Bersih/Z_061_B_A_Crop.png,0.15222059,0,Bersih,True
-Validation/Bersih/Z_061_B_D_Crop.jpg,Validation,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Bersih/Z_061_B_D_Crop.png,0.063272476,0,Bersih,True
-Validation/Bersih/Z_062_B_A_Crop.jpg,Validation,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Bersih/Z_062_B_A_Crop.png,0.122204274,0,Bersih,True
-Validation/Bersih/Z_062_B_D_Crop.jpg,Validation,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Bersih/Z_062_B_D_Crop.png,0.02812954,0,Bersih,True
-Validation/Bersih/Z_063_B_A_Crop.jpg,Validation,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Bersih/Z_063_B_A_Crop.png,0.6763343,1,Kotor,False
-Validation/Bersih/Z_063_B_D_Crop.jpg,Validation,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Bersih/Z_063_B_D_Crop.png,0.20915791,0,Bersih,True
-Validation/Bersih/Z_064_B_A_Crop.jpg,Validation,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Bersih/Z_064_B_A_Crop.png,0.08783357,0,Bersih,True
-Validation/Bersih/Z_064_B_D_Crop.jpg,Validation,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Bersih/Z_064_B_D_Crop.png,0.08664844,0,Bersih,True
-Validation/Bersih/Z_067_B_A_Crop.jpg,Validation,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Bersih/Z_067_B_A_Crop.png,0.8397821,1,Kotor,False
-Validation/Bersih/Z_067_B_D_Crop.jpg,Validation,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Bersih/Z_067_B_D_Crop.png,0.28064847,0,Bersih,True
-Validation/Bersih/Z_073_B_A_Crop.jpg,Validation,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Bersih/Z_073_B_A_Crop.png,0.05760002,0,Bersih,True
-Validation/Bersih/Z_073_B_D_Crop.jpg,Validation,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Bersih/Z_073_B_D_Crop.png,0.08778292,0,Bersih,True
-Validation/Bersih/Z_074_B_A_Crop.jpg,Validation,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Bersih/Z_074_B_A_Crop.png,0.061557326,0,Bersih,True
-Validation/Bersih/Z_074_B_D_Crop.jpg,Validation,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Bersih/Z_074_B_D_Crop.png,0.025764754,0,Bersih,True
-Validation/Bersih/Z_075_B_A_Crop.jpg,Validation,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Bersih/Z_075_B_A_Crop.png,0.06285211,0,Bersih,True
-Validation/Bersih/Z_075_B_D_Crop.jpg,Validation,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Bersih/Z_075_B_D_Crop.png,0.02951188,0,Bersih,True
-Validation/Bersih/Z_076_B_A_Crop.jpg,Validation,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Bersih/Z_076_B_A_Crop.png,0.02753569,0,Bersih,True
-Validation/Bersih/Z_076_B_D_Crop.jpg,Validation,Bersih,Primer,0,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Bersih/Z_076_B_D_Crop.png,0.005750243,0,Bersih,True
-Validation/Kotor/F_009_K_A_Crop.jpg,Validation,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Kotor/F_009_K_A_Crop.png,0.99032426,1,Kotor,True
-Validation/Kotor/F_009_K_D_Crop.jpg,Validation,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Kotor/F_009_K_D_Crop.png,0.94649976,1,Kotor,True
-Validation/Kotor/Z_078_K_A_Crop.jpg,Validation,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Kotor/Z_078_K_A_Crop.png,0.6612745,1,Kotor,True
-Validation/Kotor/Z_078_K_D_Crop.jpg,Validation,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Kotor/Z_078_K_D_Crop.png,0.45514065,0,Bersih,False
-Validation/Kotor/Z_079_K_A_Crop.jpg,Validation,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Kotor/Z_079_K_A_Crop.png,0.5128912,1,Kotor,True
-Validation/Kotor/Z_079_K_D_Crop.jpg,Validation,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Kotor/Z_079_K_D_Crop.png,0.24775788,0,Bersih,False
-Validation/Kotor/Z_080_K_A_Crop.jpg,Validation,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Kotor/Z_080_K_A_Crop.png,0.20369872,0,Bersih,False
-Validation/Kotor/Z_080_K_D_Crop.jpg,Validation,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Kotor/Z_080_K_D_Crop.png,0.552744,1,Kotor,True
-Validation/Kotor/Z_081_K_A_Crop.jpg,Validation,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Kotor/Z_081_K_A_Crop.png,0.82630336,1,Kotor,True
-Validation/Kotor/Z_081_K_D_Crop.jpg,Validation,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Kotor/Z_081_K_D_Crop.png,0.8409055,1,Kotor,True
-Validation/Kotor/Z_082_K_A_Crop.jpg,Validation,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Kotor/Z_082_K_A_Crop.png,0.84442514,1,Kotor,True
-Validation/Kotor/Z_082_K_D_Crop.jpg,Validation,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Kotor/Z_082_K_D_Crop.png,0.6602959,1,Kotor,True
-Validation/Kotor/Z_083_K_A_Crop.jpg,Validation,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Kotor/Z_083_K_A_Crop.png,0.60072196,1,Kotor,True
-Validation/Kotor/Z_083_K_D_Crop.jpg,Validation,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Kotor/Z_083_K_D_Crop.png,0.26345944,0,Bersih,False
-Validation/Kotor/Z_085_K_A_Crop.jpg,Validation,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Kotor/Z_085_K_A_Crop.png,0.97850454,1,Kotor,True
-Validation/Kotor/Z_085_K_D_Crop.jpg,Validation,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Kotor/Z_085_K_D_Crop.png,0.7453961,1,Kotor,True
-Validation/Kotor/Z_086_K_A_Crop.jpg,Validation,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Kotor/Z_086_K_A_Crop.png,0.33404633,0,Bersih,False
-Validation/Kotor/Z_086_K_D_Crop.jpg,Validation,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Kotor/Z_086_K_D_Crop.png,0.73640615,1,Kotor,True
-Validation/Kotor/Z_087_K_A_Crop.jpg,Validation,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Kotor/Z_087_K_A_Crop.png,0.21641564,0,Bersih,False
-Validation/Kotor/Z_087_K_D_Crop.jpg,Validation,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Kotor/Z_087_K_D_Crop.png,0.15864368,0,Bersih,False
-Validation/Kotor/Z_088_K_A_Crop.jpg,Validation,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Kotor/Z_088_K_A_Crop.png,0.093748555,0,Bersih,False
-Validation/Kotor/Z_088_K_D_Crop.jpg,Validation,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Kotor/Z_088_K_D_Crop.png,0.3902331,0,Bersih,False
-Validation/Kotor/Z_089_K_A_Crop.jpg,Validation,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Kotor/Z_089_K_A_Crop.png,0.8440002,1,Kotor,True
-Validation/Kotor/Z_089_K_D_Crop.jpg,Validation,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Kotor/Z_089_K_D_Crop.png,0.5124977,1,Kotor,True
-Validation/Kotor/Z_090_K_A_Crop.jpg,Validation,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Kotor/Z_090_K_A_Crop.png,0.8962121,1,Kotor,True
-Validation/Kotor/Z_090_K_D_Crop.jpg,Validation,Kotor,Primer,1,/content/drive/MyDrive/Computer Vision/03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/P0_Baseline/Validation/Kotor/Z_090_K_D_Crop.png,0.8203796,1,Kotor,True
+Validation/Bersih/F_012_B_A_Crop.jpg,Validation,Bersih,Primer,0,/content/progress2_v1/P0_Baseline/Validation/Bersih/F_012_B_A_Crop.png,0.19596212,0,Bersih,True
+Validation/Bersih/F_012_B_D_Crop.jpg,Validation,Bersih,Primer,0,/content/progress2_v1/P0_Baseline/Validation/Bersih/F_012_B_D_Crop.png,0.19931251,0,Bersih,True
+Validation/Bersih/F_013_B_A_Crop.jpg,Validation,Bersih,Primer,0,/content/progress2_v1/P0_Baseline/Validation/Bersih/F_013_B_A_Crop.png,0.12936985,0,Bersih,True
+Validation/Bersih/F_013_B_D_Crop.jpg,Validation,Bersih,Primer,0,/content/progress2_v1/P0_Baseline/Validation/Bersih/F_013_B_D_Crop.png,0.27538115,0,Bersih,True
+Validation/Bersih/Z_059_B_A_Crop.jpg,Validation,Bersih,Primer,0,/content/progress2_v1/P0_Baseline/Validation/Bersih/Z_059_B_A_Crop.png,0.016290493,0,Bersih,True
+Validation/Bersih/Z_059_B_D_Crop.jpg,Validation,Bersih,Primer,0,/content/progress2_v1/P0_Baseline/Validation/Bersih/Z_059_B_D_Crop.png,0.011228763,0,Bersih,True
+Validation/Bersih/Z_060_B_A_Crop.jpg,Validation,Bersih,Primer,0,/content/progress2_v1/P0_Baseline/Validation/Bersih/Z_060_B_A_Crop.png,0.012282481,0,Bersih,True
+Validation/Bersih/Z_060_B_D_Crop.jpg,Validation,Bersih,Primer,0,/content/progress2_v1/P0_Baseline/Validation/Bersih/Z_060_B_D_Crop.png,0.032107722,0,Bersih,True
+Validation/Bersih/Z_061_B_A_Crop.jpg,Validation,Bersih,Primer,0,/content/progress2_v1/P0_Baseline/Validation/Bersih/Z_061_B_A_Crop.png,0.15222059,0,Bersih,True
+Validation/Bersih/Z_061_B_D_Crop.jpg,Validation,Bersih,Primer,0,/content/progress2_v1/P0_Baseline/Validation/Bersih/Z_061_B_D_Crop.png,0.063272476,0,Bersih,True
+Validation/Bersih/Z_062_B_A_Crop.jpg,Validation,Bersih,Primer,0,/content/progress2_v1/P0_Baseline/Validation/Bersih/Z_062_B_A_Crop.png,0.122204274,0,Bersih,True
+Validation/Bersih/Z_062_B_D_Crop.jpg,Validation,Bersih,Primer,0,/content/progress2_v1/P0_Baseline/Validation/Bersih/Z_062_B_D_Crop.png,0.02812954,0,Bersih,True
+Validation/Bersih/Z_063_B_A_Crop.jpg,Validation,Bersih,Primer,0,/content/progress2_v1/P0_Baseline/Validation/Bersih/Z_063_B_A_Crop.png,0.6763343,1,Kotor,False
+Validation/Bersih/Z_063_B_D_Crop.jpg,Validation,Bersih,Primer,0,/content/progress2_v1/P0_Baseline/Validation/Bersih/Z_063_B_D_Crop.png,0.20915791,0,Bersih,True
+Validation/Bersih/Z_064_B_A_Crop.jpg,Validation,Bersih,Primer,0,/content/progress2_v1/P0_Baseline/Validation/Bersih/Z_064_B_A_Crop.png,0.08783357,0,Bersih,True
+Validation/Bersih/Z_064_B_D_Crop.jpg,Validation,Bersih,Primer,0,/content/progress2_v1/P0_Baseline/Validation/Bersih/Z_064_B_D_Crop.png,0.08664844,0,Bersih,True
+Validation/Bersih/Z_067_B_A_Crop.jpg,Validation,Bersih,Primer,0,/content/progress2_v1/P0_Baseline/Validation/Bersih/Z_067_B_A_Crop.png,0.8397821,1,Kotor,False
+Validation/Bersih/Z_067_B_D_Crop.jpg,Validation,Bersih,Primer,0,/content/progress2_v1/P0_Baseline/Validation/Bersih/Z_067_B_D_Crop.png,0.28064847,0,Bersih,True
+Validation/Bersih/Z_073_B_A_Crop.jpg,Validation,Bersih,Primer,0,/content/progress2_v1/P0_Baseline/Validation/Bersih/Z_073_B_A_Crop.png,0.05760002,0,Bersih,True
+Validation/Bersih/Z_073_B_D_Crop.jpg,Validation,Bersih,Primer,0,/content/progress2_v1/P0_Baseline/Validation/Bersih/Z_073_B_D_Crop.png,0.08778292,0,Bersih,True
+Validation/Bersih/Z_074_B_A_Crop.jpg,Validation,Bersih,Primer,0,/content/progress2_v1/P0_Baseline/Validation/Bersih/Z_074_B_A_Crop.png,0.061557326,0,Bersih,True
+Validation/Bersih/Z_074_B_D_Crop.jpg,Validation,Bersih,Primer,0,/content/progress2_v1/P0_Baseline/Validation/Bersih/Z_074_B_D_Crop.png,0.025764754,0,Bersih,True
+Validation/Bersih/Z_075_B_A_Crop.jpg,Validation,Bersih,Primer,0,/content/progress2_v1/P0_Baseline/Validation/Bersih/Z_075_B_A_Crop.png,0.06285211,0,Bersih,True
+Validation/Bersih/Z_075_B_D_Crop.jpg,Validation,Bersih,Primer,0,/content/progress2_v1/P0_Baseline/Validation/Bersih/Z_075_B_D_Crop.png,0.02951188,0,Bersih,True
+Validation/Bersih/Z_076_B_A_Crop.jpg,Validation,Bersih,Primer,0,/content/progress2_v1/P0_Baseline/Validation/Bersih/Z_076_B_A_Crop.png,0.02753569,0,Bersih,True
+Validation/Bersih/Z_076_B_D_Crop.jpg,Validation,Bersih,Primer,0,/content/progress2_v1/P0_Baseline/Validation/Bersih/Z_076_B_D_Crop.png,0.005750243,0,Bersih,True
+Validation/Kotor/F_009_K_A_Crop.jpg,Validation,Kotor,Primer,1,/content/progress2_v1/P0_Baseline/Validation/Kotor/F_009_K_A_Crop.png,0.99032426,1,Kotor,True
+Validation/Kotor/F_009_K_D_Crop.jpg,Validation,Kotor,Primer,1,/content/progress2_v1/P0_Baseline/Validation/Kotor/F_009_K_D_Crop.png,0.94649976,1,Kotor,True
+Validation/Kotor/Z_078_K_A_Crop.jpg,Validation,Kotor,Primer,1,/content/progress2_v1/P0_Baseline/Validation/Kotor/Z_078_K_A_Crop.png,0.6612745,1,Kotor,True
+Validation/Kotor/Z_078_K_D_Crop.jpg,Validation,Kotor,Primer,1,/content/progress2_v1/P0_Baseline/Validation/Kotor/Z_078_K_D_Crop.png,0.45514065,0,Bersih,False
+Validation/Kotor/Z_079_K_A_Crop.jpg,Validation,Kotor,Primer,1,/content/progress2_v1/P0_Baseline/Validation/Kotor/Z_079_K_A_Crop.png,0.5128912,1,Kotor,True
+Validation/Kotor/Z_079_K_D_Crop.jpg,Validation,Kotor,Primer,1,/content/progress2_v1/P0_Baseline/Validation/Kotor/Z_079_K_D_Crop.png,0.24775788,0,Bersih,False
+Validation/Kotor/Z_080_K_A_Crop.jpg,Validation,Kotor,Primer,1,/content/progress2_v1/P0_Baseline/Validation/Kotor/Z_080_K_A_Crop.png,0.20369872,0,Bersih,False
+Validation/Kotor/Z_080_K_D_Crop.jpg,Validation,Kotor,Primer,1,/content/progress2_v1/P0_Baseline/Validation/Kotor/Z_080_K_D_Crop.png,0.552744,1,Kotor,True
+Validation/Kotor/Z_081_K_A_Crop.jpg,Validation,Kotor,Primer,1,/content/progress2_v1/P0_Baseline/Validation/Kotor/Z_081_K_A_Crop.png,0.82630336,1,Kotor,True
+Validation/Kotor/Z_081_K_D_Crop.jpg,Validation,Kotor,Primer,1,/content/progress2_v1/P0_Baseline/Validation/Kotor/Z_081_K_D_Crop.png,0.8409055,1,Kotor,True
+Validation/Kotor/Z_082_K_A_Crop.jpg,Validation,Kotor,Primer,1,/content/progress2_v1/P0_Baseline/Validation/Kotor/Z_082_K_A_Crop.png,0.84442514,1,Kotor,True
+Validation/Kotor/Z_082_K_D_Crop.jpg,Validation,Kotor,Primer,1,/content/progress2_v1/P0_Baseline/Validation/Kotor/Z_082_K_D_Crop.png,0.6602959,1,Kotor,True
+Validation/Kotor/Z_083_K_A_Crop.jpg,Validation,Kotor,Primer,1,/content/progress2_v1/P0_Baseline/Validation/Kotor/Z_083_K_A_Crop.png,0.60072196,1,Kotor,True
+Validation/Kotor/Z_083_K_D_Crop.jpg,Validation,Kotor,Primer,1,/content/progress2_v1/P0_Baseline/Validation/Kotor/Z_083_K_D_Crop.png,0.26345944,0,Bersih,False
+Validation/Kotor/Z_085_K_A_Crop.jpg,Validation,Kotor,Primer,1,/content/progress2_v1/P0_Baseline/Validation/Kotor/Z_085_K_A_Crop.png,0.97850454,1,Kotor,True
+Validation/Kotor/Z_085_K_D_Crop.jpg,Validation,Kotor,Primer,1,/content/progress2_v1/P0_Baseline/Validation/Kotor/Z_085_K_D_Crop.png,0.7453961,1,Kotor,True
+Validation/Kotor/Z_086_K_A_Crop.jpg,Validation,Kotor,Primer,1,/content/progress2_v1/P0_Baseline/Validation/Kotor/Z_086_K_A_Crop.png,0.33404633,0,Bersih,False
+Validation/Kotor/Z_086_K_D_Crop.jpg,Validation,Kotor,Primer,1,/content/progress2_v1/P0_Baseline/Validation/Kotor/Z_086_K_D_Crop.png,0.73640615,1,Kotor,True
+Validation/Kotor/Z_087_K_A_Crop.jpg,Validation,Kotor,Primer,1,/content/progress2_v1/P0_Baseline/Validation/Kotor/Z_087_K_A_Crop.png,0.21641564,0,Bersih,False
+Validation/Kotor/Z_087_K_D_Crop.jpg,Validation,Kotor,Primer,1,/content/progress2_v1/P0_Baseline/Validation/Kotor/Z_087_K_D_Crop.png,0.15864368,0,Bersih,False
+Validation/Kotor/Z_088_K_A_Crop.jpg,Validation,Kotor,Primer,1,/content/progress2_v1/P0_Baseline/Validation/Kotor/Z_088_K_A_Crop.png,0.093748555,0,Bersih,False
+Validation/Kotor/Z_088_K_D_Crop.jpg,Validation,Kotor,Primer,1,/content/progress2_v1/P0_Baseline/Validation/Kotor/Z_088_K_D_Crop.png,0.3902331,0,Bersih,False
+Validation/Kotor/Z_089_K_A_Crop.jpg,Validation,Kotor,Primer,1,/content/progress2_v1/P0_Baseline/Validation/Kotor/Z_089_K_A_Crop.png,0.8440002,1,Kotor,True
+Validation/Kotor/Z_089_K_D_Crop.jpg,Validation,Kotor,Primer,1,/content/progress2_v1/P0_Baseline/Validation/Kotor/Z_089_K_D_Crop.png,0.5124977,1,Kotor,True
+Validation/Kotor/Z_090_K_A_Crop.jpg,Validation,Kotor,Primer,1,/content/progress2_v1/P0_Baseline/Validation/Kotor/Z_090_K_A_Crop.png,0.8962121,1,Kotor,True
+Validation/Kotor/Z_090_K_D_Crop.jpg,Validation,Kotor,Primer,1,/content/progress2_v1/P0_Baseline/Validation/Kotor/Z_090_K_D_Crop.png,0.8203796,1,Kotor,True

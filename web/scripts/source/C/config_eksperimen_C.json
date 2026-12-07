@@ -2,7 +2,7 @@
   "eksperimen": "C",
   "variant": "P1_CLAHE",
   "model": "MobileNetV2 (ImageNet, backbone beku)",
-  "manifest": "03_hasil_eksperimen/PCD/03_batch_preprocessing/progress2_v1/preprocessing_manifest_gabungan.csv",
+  "manifest": "03_hasil_eksperimen/2. PCD/03_batch_preprocessing/progress2_v1/preprocessing_manifest_gabungan.csv",
   "kolom_input": "p1_rel",
   "pcd_config": {
     "version": "progress2_v1",
@@ -39,5 +39,5 @@
   },
   "tensorflow": "2.21.0",
   "model_file": "model_P1_25epoch.keras",
-  "pembanding": "03_hasil_eksperimen/DL/MobileNetV2_P0/model_P0_25epoch.keras"
+  "pembanding": "03_hasil_eksperimen/4. DL/MobileNetV2_P0/model_P0_25epoch.keras"
 }
